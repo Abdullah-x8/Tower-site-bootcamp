@@ -1,0 +1,27 @@
+# Tower Site Assistant: Python 3.11.
+# Pinned to the versions the notebook, evaluation and app were run with.
+# CPU-only PyTorch (for the Hugging Face cross-encoder reranker), avoiding the multi-GB CUDA build.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0
+sentence-transformers==6.3.0
+transformers==5.24.1
+
+langchain==1.5.2
+langchain-core==1.8.5
+langchain-classic==1.1.0
+langchain-community==0.4.2
+langchain-google-genai==4.5.3
+langchain-text-splitters==1.2.0
+langgraph==1.2.24
+faiss-cpu==1.16.0
+rank-bm25==0.2.2
+
+pytesseract==0.3.13
+pillow==12.3.0
+pandas==3.1.2
+numpy==2.4.6
+python-dotenv==1.2.4
+
+streamlit==1.67.0
+ipython==9.19.1
+ipykernel==7.4.0

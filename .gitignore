@@ -1,0 +1,9 @@
+# secrets: never commit
+.env
+.streamlit/secrets.toml
+
+# local caches (the embedding cache is kept so a fresh deploy needs fewer API calls)
+outputs/.cache/llm_cache.db
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store

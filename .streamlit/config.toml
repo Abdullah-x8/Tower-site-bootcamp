@@ -1,0 +1,6 @@
+[server]
+# torch + the file watcher produce noisy errors; edit-and-reload is not needed here
+fileWatcherType = "none"
+
+[browser]
+gatherUsageStats = false
